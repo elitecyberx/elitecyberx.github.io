@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b16">
+<meta name="description" content="KASIF X DIGITAL — premium digital services, website design, creator support and account security guidance.">
+<title>KASIF X DIGITAL — Elite Digital Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070b16;--panel:#10182a;--panel2:#141f35;--text:#f4f7ff;--muted:#a5b1c9;--line:rgba(180,201,255,.14);--cyan:#5de1ff;--violet:#9278ff;--pink:#ff70b8;--green:#67e6b1;--head:"Space Grotesk",sans-serif;--body:"DM Sans",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 var(--body);overflow-x:hidden}a{color:inherit}button,input{font:inherit}
+.bgfx{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden;background:radial-gradient(ellipse at 8% 5%,rgba(102,79,255,.19),transparent 34%),radial-gradient(ellipse at 92% 28%,rgba(41,204,255,.14),transparent 32%),radial-gradient(ellipse at 45% 100%,rgba(255,83,166,.09),transparent 36%)}
+.bgfx:after{content:"";position:absolute;inset:0;opacity:.13;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent 88%)}
+.orb{position:absolute;width:340px;height:340px;border-radius:50%;filter:blur(95px);opacity:.17;animation:float 18s ease-in-out infinite alternate}.orb.a{background:#6b56ff;top:8%;left:-190px}.orb.b{background:#25cfff;right:-180px;top:48%;animation-delay:-7s}@keyframes float{to{transform:translate(90px,70px) scale(1.18)}}
+.wrap{width:min(1160px,calc(100% - 40px));margin:auto}.top{position:sticky;top:0;z-index:20;background:rgba(7,11,22,.78);backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.06)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:700 17px var(--head);letter-spacing:.4px}.mark{width:39px;height:39px;border-radius:13px;display:grid;place-items:center;color:#07111b;background:linear-gradient(135deg,var(--cyan),var(--violet));box-shadow:0 8px 28px #5de1ff2c;font-weight:800}.brand small{display:block;color:#91a0ba;font:700 9px var(--body);letter-spacing:2px;margin-top:-3px}
+.navlinks{display:flex;align-items:center;gap:23px}.navlinks a{color:#c3cde0;text-decoration:none;font-size:13px}.navlinks a:hover{color:var(--cyan)}.nav-actions{display:flex;gap:9px;align-items:center}.menu{display:none;background:transparent;border:1px solid var(--line);color:white;border-radius:11px;padding:8px 12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:999px;border:1px solid transparent;text-decoration:none;font-size:13px;font-weight:700;cursor:pointer;transition:.2s}.btn.primary{color:#07111b;background:linear-gradient(110deg,var(--cyan),#a395ff);box-shadow:0 10px 28px #5de1ff20}.btn.ghost{color:var(--text);background:#ffffff08;border-color:var(--line)}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.hero{padding:94px 0 70px}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #5de1ff44;border-radius:999px;background:#5de1ff0c;color:#b5f3ff;font-size:11px;font-weight:800;letter-spacing:1.4px}.pulse{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px #67e6b11c}
+h1,h2,h3,p{margin-top:0}h1{font:700 clamp(43px,6.5vw,76px)/1.04 var(--head);letter-spacing:-3px;margin:23px 0}h2{font:700 clamp(30px,4vw,44px)/1.14 var(--head);letter-spacing:-1.5px;margin:12px 0}.grad{background:linear-gradient(100deg,#fff 4%,var(--cyan) 48%,#b49aff 90%);background-clip:text;-webkit-background-clip:text;color:transparent}.lead{max-width:610px;color:var(--muted);font-size:16px;line-height:1.85}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.checks{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px;color:#bac6dc;font-size:11px}.checks span:before{content:"✓";color:var(--green);font-weight:800;margin-right:7px}
+.preview{padding:22px;border:1px solid #ffffff24;border-radius:28px;background:linear-gradient(145deg,#ffffff17,#ffffff04);box-shadow:0 28px 80px #0008;transform:perspective(1000px) rotateY(-6deg) rotateX(2deg);position:relative}.preview:before{content:"";position:absolute;inset:-1px;border-radius:28px;padding:1px;background:linear-gradient(135deg,#5de1ff88,transparent 40%,#9278ff88);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;pointer-events:none}
+.window{display:flex;gap:7px;align-items:center;padding-bottom:16px;border-bottom:1px solid var(--line)}.wd{width:8px;height:8px;border-radius:50%;background:#ff718d}.wd:nth-child(2){background:#ffd16c}.wd:nth-child(3){background:#67e6b1}.wlabel{margin-left:auto;color:#8190aa;font-size:9px;letter-spacing:1.5px}.pvtitle{font:600 17px var(--head);margin:20px 0 3px}.pvsub{color:var(--muted);font-size:11px}.pvbox{padding:16px;margin-top:16px;border-radius:16px;background:#070c18b8;border:1px solid var(--line)}.pvhead{display:flex;justify-content:space-between;gap:10px;font-size:10px}.ready{color:var(--green)}.bars{height:78px;display:flex;align-items:end;gap:8px;margin-top:14px}.bars i{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(0deg,var(--violet),var(--cyan));opacity:.85}.bars i:nth-child(1){height:35%}.bars i:nth-child(2){height:58%}.bars i:nth-child(3){height:45%}.bars i:nth-child(4){height:78%}.bars i:nth-child(5){height:61%}.bars i:nth-child(6){height:92%}.bars i:nth-child(7){height:72%}.pvtiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.tile{padding:13px;border:1px solid var(--line);border-radius:14px;background:#ffffff08}.tile b{display:block;color:var(--cyan);font:700 18px var(--head)}.tile small{font-size:9px;color:var(--muted)}
+.section{padding:76px 0}.section-head{max-width:650px;margin-bottom:30px}.kicker{font-size:10px;font-weight:800;letter-spacing:2px;color:var(--cyan)}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}
+.service-tools{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:20px}.filters{display:flex;flex-wrap:wrap;gap:8px}.filter{padding:8px 13px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;color:#c3cde0;font-size:11px;cursor:pointer}.filter.active,.filter:hover{color:#d4f9ff;background:#5de1ff19;border-color:#5de1ff66}.search{padding:10px 14px;min-width:220px;border-radius:999px;border:1px solid var(--line);background:#ffffff08;color:white;outline:none}.search:focus{border-color:var(--cyan)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{padding:23px;border:1px solid var(--line);border-radius:21px;background:linear-gradient(145deg,#141f35e8,#0d1424e8);transition:.25s;position:relative;overflow:hidden}.card:hover{transform:translateY(-5px);border-color:#5de1ff66;box-shadow:0 20px 45px #0005}.ico{width:43px;height:43px;display:grid;place-items:center;border-radius:13px;background:#5de1ff12;border:1px solid #5de1ff28;font-size:20px}.card h3{font:600 16px var(--head);margin:15px 0 7px}.card p{color:var(--muted);font-size:12px;line-height:1.75;min-height:63px}.card a{font-size:11px;color:var(--cyan);font-weight:700;text-decoration:none}.card a:hover{text-decoration:underline}
+.aboutgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;align-items:center}.aboutbox{padding:30px;border:1px solid var(--line);border-radius:25px;background:linear-gradient(145deg,#9278ff18,#5de1ff08)}.aboutbox p{color:var(--muted);font-size:13px}.features{display:grid;grid-template-columns:1fr 1fr;gap:12px}.feature{padding:17px;border:1px solid var(--line);border-radius:16px;background:#ffffff08}.feature b{display:block;font:600 13px var(--head);margin:7px 0 3px}.feature p{margin:0;color:var(--muted);font-size:11px}
+.socials{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:23px}.social{display:flex;align-items:center;gap:12px;padding:15px;border-radius:17px;border:1px solid var(--line);background:#ffffff08;text-decoration:none;transition:.2s}.social:hover{transform:translateY(-3px);border-color:#5de1ff66;background:#ffffff0d}.social svg{width:27px;height:27px;flex:none}.social b{display:block;font:600 12px var(--head)}.social small{display:block;color:var(--muted);font-size:10px;overflow-wrap:anywhere}
+.contactbox{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;padding:clamp(24px,4vw,42px);border:1px solid #5de1ff40;border-radius:26px;background:radial-gradient(ellipse at 90% 0%,#9278ff24,transparent 45%),linear-gradient(120deg,#141f35,#0c1322);box-shadow:0 25px 70px #0005}.contactbox p{color:var(--muted);font-size:13px;margin:0}.contact-actions{display:flex;gap:9px;flex-wrap:wrap}
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:11px}details{padding:17px 19px;border:1px solid var(--line);border-radius:15px;background:#ffffff07}summary{cursor:pointer;font-size:13px;font-weight:700}details p{color:var(--muted);font-size:12px;margin:10px 0 0}
+footer{padding:25px 0 35px;border-top:1px solid var(--line);color:var(--muted);font-size:11px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footlinks{display:flex;gap:15px}.footlinks a{color:var(--muted);text-decoration:none}
+.note{font-size:10px;color:#8190a8;margin-top:13px}
+.reveal{opacity:0;transform:translateY(17px);transition:.6s}.reveal.show{opacity:1;transform:none}
+[hidden]{display:none!important}
+/* Authentication dialog */
+dialog{width:min(460px,calc(100% - 28px));padding:0;border:1px solid #ffffff25;border-radius:25px;background:#10182a;color:var(--text);box-shadow:0 30px 100px #000b}
+dialog::backdrop{background:#02050bd9;backdrop-filter:blur(8px)}.auth{padding:27px}.authhead{display:flex;align-items:center;justify-content:space-between;gap:10px}.close{border:1px solid var(--line);background:#ffffff08;color:white;border-radius:10px;padding:6px 11px;cursor:pointer}.auth h2{font-size:26px;margin:20px 0 5px}.auth .hint{color:var(--muted);font-size:12px;margin-bottom:18px}.auth label{display:block;font-size:11px;font-weight:700;margin:13px 0 6px}.auth input{width:100%;padding:12px 13px;border-radius:12px;border:1px solid var(--line);background:#070d1a;color:white;outline:none}.auth input:focus{border-color:var(--cyan)}.auth .btn{width:100%;margin-top:17px}.authlinks{display:flex;justify-content:space-between;gap:10px;margin-top:13px;flex-wrap:wrap}.textbtn{background:none;border:0;padding:0;color:var(--cyan);font-size:11px;cursor:pointer}.message{min-height:20px;margin-top:12px;color:#ffb4c6;font-size:11px}.message.ok{color:var(--green)}.securityline{font-size:10px;color:#8d9ab1;margin-top:12px}.dashboard{padding:20px;border:1px solid var(--line);border-radius:18px;background:#ffffff08;margin-top:15px}.dashrow{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.dashrow strong{overflow-wrap:anywhere}.account-pill{font-size:10px;color:var(--green);background:#67e6b118;padding:5px 9px;border-radius:999px}
+@media(max-width:850px){.hero-grid,.aboutgrid{grid-template-columns:1fr}.preview{max-width:570px;transform:none}.cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.wrap{width:calc(100% - 30px)}.nav{height:68px}.menu{display:block}.navlinks{display:none;position:absolute;left:15px;right:15px;top:72px;padding:13px;border:1px solid var(--line);border-radius:17px;background:#10182a;flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:10px}.nav-actions .btn{padding:9px 12px;font-size:11px}.hero{padding:60px 0 45px}h1{letter-spacing:-2px}.lead{font-size:14px}.section{padding:58px 0}.cards,.faq{grid-template-columns:1fr}.card p{min-height:0}.service-tools{align-items:stretch}.search{width:100%}.features{grid-template-columns:1fr 1fr}.socials{grid-template-columns:1fr 1fr}.contactbox{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="bgfx" aria-hidden="true"><i class="orb a"></i><i class="orb b"></i></div>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#home"><span class="mark">KX</span><span>KASIF X DIGITAL<small>ELITE DIGITAL SERVICES</small></span></a>
+    <button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="navlinks" id="navlinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#social">Social</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <div class="nav-actions"><button class="btn ghost" id="loginOpen">Log in</button><button class="btn primary" id="signupOpen">Create account</button></div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div class="reveal">
+    <span class="eyebrow"><i class="pulse"></i> DIGITAL SUPPORT • CREATIVE SOLUTIONS</span>
+    <h1>Build your presence.<br><span class="grad">Own your digital era.</span></h1>
+    <p class="lead">A premium digital service desk for creators, gamers and growing brands. Explore website development, creative design and practical account-security guidance — with clear communication at every step.</p>
+    <div class="actions"><a class="btn primary" href="#services">Explore services ↗</a><a class="btn ghost" href="#contact">Contact us</a></div>
+    <div class="checks"><span>Mobile-first experience</span><span>Clear service scope</span><span>Privacy-conscious support</span></div>
+  </div>
+  <div class="preview reveal" aria-label="Decorative digital workspace preview">
+    <div class="window"><i class="wd"></i><i class="wd"></i><i class="wd"></i><span class="wlabel">KX / DIGITAL STUDIO</span></div>
+    <div class="pvtitle">Your digital workspace</div><div class="pvsub">A smarter starting point for your next project.</div>
+    <div class="pvbox"><div class="pvhead"><span>PROJECT OVERVIEW</span><span class="ready">● READY TO START</span></div><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+    <div class="pvtiles"><div class="tile"><b>01</b><small>WEB & BRANDING</small></div><div class="tile"><b>02</b><small>CREATOR SUPPORT</small></div><div class="tile"><b>03</b><small>ACCOUNT GUIDANCE</small></div><div class="tile"><b>04</b><small>DIGITAL SOLUTIONS</small></div></div>
+  </div>
+</div></section>
+
+<section class="section" id="services"><div class="wrap">
+  <div class="section-head reveal"><span class="kicker">WHAT WE DO</span><h2>Digital services, <span class="grad">beautifully simple.</span></h2><p>Choose a service to start a conversation. We explain the scope and next steps before any work begins.</p></div>
+  <div class="service-tools reveal"><div class="filters" id="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="web">Web & Design</button><button class="filter" data-filter="support">Digital Support</button><button class="filter" data-filter="creator">Creator Tools</button></div><input class="search" id="search" type="search" placeholder="Search services..." aria-label="Search services"></div>
+  <div class="cards" id="cards">
+    <article class="card reveal" data-cat="web"><div class="ico">🌐</div><h3>Website Development</h3><p>Modern, responsive websites for portfolios, personal brands and small businesses.</p><a href="#contact" data-service="Website Development">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="web"><div class="ico">✦</div><h3>Logo & Brand Design</h3><p>Profile graphics, banners, thumbnails and consistent visual identity concepts.</p><a href="#contact" data-service="Logo & Brand Design">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="creator"><div class="ico">🎬</div><h3>Reels & Video Editing</h3><p>Short-form video edits, captions, transitions and social-ready formatting.</p><a href="#contact" data-service="Reels & Video Editing">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="support"><div class="ico">🛡️</div><h3>Account Security Guidance</h3><p>Guidance for two-factor authentication, recovery options, privacy settings and safer account habits.</p><a href="#contact" data-service="Account Security Guidance">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="support"><div class="ico">🔐</div><h3>Official Recovery Guidance</h3><p>Help understanding official platform recovery steps. Platform decisions cannot be guaranteed.</p><a href="#contact" data-service="Official Recovery Guidance">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="support"><div class="ico">©</div><h3>Copyright Report Help</h3><p>Organize ownership details and prepare accurate reports for content you own or are authorized to represent.</p><a href="#contact" data-service="Copyright Report Help">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="creator"><div class="ico">📱</div><h3>Social Profile Setup</h3><p>Bio writing, profile presentation, highlight planning and consistent brand styling.</p><a href="#contact" data-service="Social Profile Setup">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="creator"><div class="ico">🧠</div><h3>Content Planning</h3><p>Content ideas, posting calendars and creative direction for your online presence.</p><a href="#contact" data-service="Content Planning">Ask about this ↗</a></article>
+    <article class="card reveal" data-cat="web"><div class="ico">⚙️</div><h3>Website Updates</h3><p>Content changes, layout improvements and GitHub Pages publishing guidance.</p><a href="#contact" data-service="Website Updates">Ask about this ↗</a></article>
+  </div>
+  <p class="note">Services are provided only where lawful and permitted by the relevant platform. No guaranteed account reinstatements, follower counts or platform decisions.</p>
+</div></section>
+
+<section class="section" id="about"><div class="wrap aboutgrid">
+  <div class="aboutbox reveal"><span class="kicker">WHY KASIF X DIGITAL</span><h2>Premium look.<br><span class="grad">Honest support.</span></h2><p>Every request starts with understanding what you need. We explain what can be done, what information is required and what remains under a platform's control.</p><a class="btn ghost" href="#contact">Start a conversation ↗</a></div>
+  <div class="features reveal"><div class="feature"><span>◇</span><b>Modern approach</b><p>Clean design and practical digital solutions.</p></div><div class="feature"><span>◎</span><b>Clear updates</b><p>Understand the scope and next steps.</p></div><div class="feature"><span>⌁</span><b>Privacy aware</b><p>Never share passwords or OTP codes.</p></div><div class="feature"><span>✧</span><b>Honest guidance</b><p>No false guarantees about platforms.</p></div></div>
+</div></section>
+
+<section class="section" id="social"><div class="wrap">
+  <div class="section-head reveal"><span class="kicker">FIND US ONLINE</span><h2>Connect on your <span class="grad">platform.</span></h2><p>Choose an official social channel below. Each button opens the matching profile, channel or support link.</p></div>
+  <div class="socials reveal" id="socialLinks">
+    <a class="social" href="https://www.instagram.com/_k4sif/" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="32" x2="32" y2="0"><stop stop-color="#ffcf4a"/><stop offset=".5" stop-color="#f04c91"/><stop offset="1" stop-color="#7357e8"/></linearGradient></defs><rect x="2" y="2" width="28" height="28" rx="8" fill="url(#ig)"/><rect x="9" y="9" width="14" height="14" rx="5" fill="none" stroke="white" stroke-width="2"/><circle cx="16" cy="16" r="3.5" fill="none" stroke="white" stroke-width="2"/><circle cx="22.3" cy="9.8" r="1.4" fill="white"/></svg><span><b>Instagram Profile</b><small>@_k4sif</small></span></a>
+    <a class="social" href="https://www.instagram.com/channel/AbathGe5Gqr4mzNB/" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="igc" x1="0" y1="32" x2="32" y2="0"><stop stop-color="#ffcf4a"/><stop offset=".5" stop-color="#f04c91"/><stop offset="1" stop-color="#7357e8"/></linearGradient></defs><rect x="2" y="2" width="28" height="28" rx="8" fill="url(#igc)"/><path d="M9 11h14M9 16h10M9 21h7" stroke="white" stroke-width="2" stroke-linecap="round"/></svg><span><b>Instagram Broadcast</b><small>Updates channel</small></span></a>
+    <a class="social" href="https://t.me/god_kasif" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#28a9e8"/><path d="m7 15 17-7-4 17-5-4-3 3 1-6 9-8-11 7z" fill="white"/></svg><span><b>Telegram Channel</b><small>@god_kasif</small></span></a>
+    <a class="social" href="https://t.me/Godxkasif" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#28a9e8"/><path d="m7 15 17-7-4 17-5-4-3 3 1-6 9-8-11 7z" fill="white"/></svg><span><b>Telegram Support</b><small>@Godxkasif</small></span></a>
+    <a class="social" href="https://wa.me/18254713803" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#25d366"/><path d="M8 24l1.3-4A11 11 0 1 1 13 25l-5 1zm5-14c-.5 0-.8.2-1.1.7-.3.5-1.2 1.3-1.2 3.1s1.2 3.5 1.4 3.8c.2.3 2.4 3.9 6 5.3 3 .0 3.6-.7 4.2-1.6.5-.8.5-1.5.4-1.7-.1-.2-.4-.3-.8-.5l-2.4-1.1c-.3-.1-.6-.2-.8.2-.3.4-.9 1.1-1.1 1.3-.2.2-.4.3-.8.1-.4-.2-1.6-.6-3-1.9-1.1-1-1.8-2.1-2-2.5-.2-.4 0-.6.2-.8l.6-.7c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6L14 10c-.2-.5-.5-.4-.8-.4z" fill="white"/></svg><span><b>WhatsApp</b><small>Direct chat</small></span></a>
+    <a class="social" href="mailto:k4sifx@gmail.com"><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="6" width="26" height="20" rx="4" fill="#9fd8ff"/><path d="m5 9 11 9L27 9" fill="none" stroke="#0b1728" stroke-width="2"/></svg><span><b>Email</b><small>k4sifx@gmail.com</small></span></a>
+    <a class="social" href="https://www.facebook.com/" target="_blank" rel="noopener" id="facebookLink"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1877f2"/><path d="M18 27V17h3l.5-4H18v-2c0-1.2.4-2 2-2h2V5.5c-.8-.1-1.8-.2-3-.2-3 0-5 1.8-5 5.2V13h-3v4h3v10z" fill="white"/></svg><span><b>Facebook</b><small>Replace with your page URL</small></span></a>
+  </div>
+  <p class="note">Facebook currently opens Facebook home because a specific page/profile URL was not present in the supplied site file.</p>
+</div></section>
+
+<section class="section" id="faq"><div class="wrap"><div class="section-head reveal"><span class="kicker">GOOD TO KNOW</span><h2>Frequently asked <span class="grad">questions.</span></h2></div><div class="faq">
+  <details class="reveal"><summary>How do I request a service?</summary><p>Choose a contact channel and describe what you need. Share only the minimum information required.</p></details>
+  <details class="reveal"><summary>Can account recovery be guaranteed?</summary><p>No. Only the platform can decide account appeals. We can explain official recovery steps and help organize information.</p></details>
+  <details class="reveal"><summary>Is the login real?</summary><p>Yes, after you connect your own Firebase project and enable Email/Password Authentication. Until then, account creation is intentionally disabled.</p></details>
+  <details class="reveal"><summary>Should I share my password or OTP?</summary><p>No. Never send passwords, one-time codes, recovery codes or sensitive identity documents to anyone through chat.</p></details>
+</div></div></section>
+
+<section class="section" id="contact"><div class="wrap"><div class="contactbox reveal"><div><span class="kicker">LET'S CONNECT</span><h2>Have a project in mind?</h2><p>Tell us what you want to build or improve. We'll discuss the scope and next steps.</p></div><div class="contact-actions"><a class="btn primary" href="https://wa.me/18254713803" target="_blank" rel="noopener">WhatsApp ↗</a><a class="btn ghost" href="https://t.me/Godxkasif" target="_blank" rel="noopener">Telegram ↗</a><a class="btn ghost" href="mailto:k4sifx@gmail.com">Email ↗</a></div></div><p class="note">Independent digital services. Not affiliated with or endorsed by Meta, Instagram, Facebook, Google, Garena or any other platform.</p></div></section>
+</main>
+
+<footer><div class="wrap foot"><span>© <span id="year"></span> KASIF X DIGITAL. All rights reserved.</span><span class="footlinks"><a href="#home">Back to top ↑</a><a href="#services">Services</a><a href="#contact">Contact</a></span></div></footer>
+
+<dialog id="authDialog">
+  <div class="auth">
+    <div class="authhead"><a class="brand" href="#"><span class="mark">KX</span><span>KASIF X DIGITAL<small>SECURE MEMBER ACCESS</small></span></a><button class="close" id="authClose" aria-label="Close">✕</button></div>
+    <h2 id="authTitle">Welcome back.</h2><p class="hint" id="authHint">Sign in with your verified email address.</p>
+    <form id="authForm">
+      <div id="nameWrap" hidden><label for="displayName">Your name</label><input id="displayName" autocomplete="name" maxlength="60" placeholder="Your name"></div>
+      <label for="authEmail">Email address</label><input id="authEmail" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+      <label for="authPassword">Password</label><input id="authPassword" type="password" autocomplete="current-password" minlength="8" required placeholder="At least 8 characters">
+      <div id="confirmWrap" hidden><label for="confirmPassword">Confirm password</label><input id="confirmPassword" type="password" autocomplete="new-password" minlength="8" placeholder="Re-enter password"></div>
+      <button class="btn primary" id="authSubmit" type="submit">Log in securely</button>
+    </form>
+    <div class="authlinks"><button class="textbtn" id="modeSwitch" type="button">Create an account</button><button class="textbtn" id="forgot" type="button">Forgot password?</button></div>
+    <div class="message" id="authMessage" role="status" aria-live="polite"></div>
+    <p class="securityline">Protected sign-in • Email verification required • Never share your password or OTP.</p>
+  </div>
+</dialog>
+
+<dialog id="memberDialog">
+  <div class="auth">
+    <div class="authhead"><a class="brand" href="#"><span class="mark">KX</span><span>MEMBER AREA<small>YOUR ACCOUNT</small></span></a><button class="close" id="memberClose">✕</button></div>
+    <h2>You're signed in.</h2><p class="hint">Your verified member session is active.</p>
+    <div class="dashboard"><div class="dashrow"><strong id="memberEmail">—</strong><span class="account-pill">VERIFIED</span></div><p class="hint" style="margin:12px 0 0">This is your member access area. Contact support if you need help with a service request.</p></div>
+    <button class="btn primary" id="logout" type="button">Log out securely</button>
+  </div>
+</dialog>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-check-compat.js"></script>
+<script>
+/*
+  FIREBASE SETUP:
+  1) Create your own Firebase project.
+  2) Add a Web App and paste its public firebaseConfig below.
+  3) Enable Authentication > Email/Password.
+  4) Create a reCAPTCHA v3 site key and register App Check.
+  5) Paste the PUBLIC reCAPTCHA SITE KEY below (never put the secret key here).
+  6) Add your GitHub Pages domain to Firebase Authentication > Settings > Authorized domains.
+*/
+const FIREBASE_CONFIG = {
+  apiKey: "PASTE_FIREBASE_API_KEY",
+  authDomain: "PASTE_PROJECT_ID.firebaseapp.com",
+  projectId: "PASTE_PROJECT_ID",
+  appId: "PASTE_FIREBASE_APP_ID"
+};
+const RECAPTCHA_V3_SITE_KEY = "PASTE_PUBLIC_RECAPTCHA_V3_SITE_KEY";
+
+// Social URLs are taken from the supplied website draft. Replace Facebook with your page URL.
+const SOCIAL = {
+  whatsapp: "https://wa.me/18254713803",
+  instagram: "https://www.instagram.com/_k4sif/",
+  instagramBroadcast: "https://www.instagram.com/channel/AbathGe5Gqr4mzNB/",
+  telegramChannel: "https://t.me/god_kasif",
+  telegramSupport: "https://t.me/Godxkasif",
+  email: "k4sifx@gmail.com",
+  facebook: "https://www.facebook.com/"
+};
+
+document.getElementById("year").textContent = new Date().getFullYear();
+const menu = document.getElementById("menu"), navlinks = document.getElementById("navlinks");
+menu.addEventListener("click", () => {
+  const opened = navlinks.classList.toggle("open");
+  menu.setAttribute("aria-expanded", String(opened));
+  menu.textContent = opened ? "✕" : "☰";
+});
+navlinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => {
+  navlinks.classList.remove("open"); menu.setAttribute("aria-expanded","false"); menu.textContent="☰";
+}));
+
+let filter = "all";
+const search = document.getElementById("search");
+const serviceCards = [...document.querySelectorAll(".card")];
+function filterServices(){
+  const q = search.value.trim().toLowerCase();
+  serviceCards.forEach(card => {
+    card.hidden = !((filter === "all" || card.dataset.cat === filter) && card.textContent.toLowerCase().includes(q));
+  });
+}
+document.getElementById("filters").addEventListener("click", e => {
+  const b=e.target.closest("[data-filter]"); if(!b)return;
+  filter=b.dataset.filter;
+  document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));
+  filterServices();
+});
+search.addEventListener("input",filterServices);
+
+const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+  if(entry.isIntersecting){entry.target.classList.add("show");observer.unobserve(entry.target);}
+}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+const authDialog=document.getElementById("authDialog");
+const memberDialog=document.getElementById("memberDialog");
+const authForm=document.getElementById("authForm");
+const authMessage=document.getElementById("authMessage");
+const authTitle=document.getElementById("authTitle");
+const authHint=document.getElementById("authHint");
+const authSubmit=document.getElementById("authSubmit");
+const nameWrap=document.getElementById("nameWrap");
+const confirmWrap=document.getElementById("confirmWrap");
+const passwordInput=document.getElementById("authPassword");
+let authMode="login", auth=null, firebaseReady=false;
+
+function showMessage(text, good=false){
+  authMessage.textContent=text;
+  authMessage.classList.toggle("ok",good);
+}
+function setMode(mode){
+  authMode=mode;
+  const signup=mode==="signup";
+  nameWrap.hidden=!signup;
+  confirmWrap.hidden=!signup;
+  document.getElementById("forgot").hidden=signup;
+  authTitle.textContent=signup?"Create your account.":"Welcome back.";
+  authHint.textContent=signup?"Register with your email. You must verify it before member access.":"Sign in with your verified email address.";
+  authSubmit.textContent=signup?"Create secure account":"Log in securely";
+  document.getElementById("modeSwitch").textContent=signup?"Already registered? Log in":"Create an account";
+  passwordInput.autocomplete=signup?"new-password":"current-password";
+  showMessage("");
+}
+function openAuth(mode){
+  setMode(mode);
+  if(!authDialog.open)authDialog.showModal();
+}
+document.getElementById("loginOpen").addEventListener("click",()=>openAuth("login"));
+document.getElementById("signupOpen").addEventListener("click",()=>openAuth("signup"));
+document.getElementById("authClose").addEventListener("click",()=>authDialog.close());
+document.getElementById("memberClose").addEventListener("click",()=>memberDialog.close());
+document.getElementById("modeSwitch").addEventListener("click",()=>setMode(authMode==="login"?"signup":"login"));
+
+const configReady = FIREBASE_CONFIG.apiKey !== "PASTE_FIREBASE_API_KEY" &&
+  FIREBASE_CONFIG.projectId !== "PASTE_PROJECT_ID" &&
+  FIREBASE_CONFIG.appId !== "PASTE_FIREBASE_APP_ID";
+const appCheckReady = RECAPTCHA_V3_SITE_KEY !== "PASTE_PUBLIC_RECAPTCHA_V3_SITE_KEY";
+
+if(configReady){
+  try{
+    firebase.initializeApp(FIREBASE_CONFIG);
+    if(appCheckReady){
+      try{
+        firebase.appCheck().activate(RECAPTCHA_V3_SITE_KEY,true);
+      }catch(appCheckError){
+        console.warn("App Check setup needs review:",appCheckError);
+      }
+    }
+    auth=firebase.auth();
+    firebaseReady=true;
+    auth.onAuthStateChanged(user=>{
+      if(user && user.emailVerified){
+        document.getElementById("memberEmail").textContent=user.email;
+        if(authDialog.open)authDialog.close();
+        if(!memberDialog.open)memberDialog.showModal();
+      }else if(user && !user.emailVerified){
+        showMessage("Please verify your email using the link we sent, then log in again.");
+        auth.signOut();
+      }
+    });
+  }catch(error){
+    console.error(error);
+  }
+}
+
+document.getElementById("forgot").addEventListener("click",async()=>{
+  if(!firebaseReady){showMessage("Login setup is not complete yet. Follow SETUP-HINDI.md.");return;}
+  const email=document.getElementById("authEmail").value.trim();
+  if(!email){showMessage("Enter your email address first.");return;}
+  try{await auth.sendPasswordResetEmail(email);showMessage("Password reset link sent. Check your inbox and spam folder.",true);}
+  catch(e){showMessage("Could not send reset email. Check the email and Firebase setup.");}
+});
+
+authForm.addEventListener("submit",async e=>{
+  e.preventDefault();showMessage("");
+  if(!firebaseReady){showMessage("Real login is not activated yet. Add your Firebase settings using SETUP-HINDI.md.");return;}
+  const email=document.getElementById("authEmail").value.trim();
+  const password=passwordInput.value;
+  if(password.length<8){showMessage("Use a password with at least 8 characters.");return;}
+  authSubmit.disabled=true;authSubmit.textContent="Please wait…";
+  try{
+    if(authMode==="signup"){
+      const confirm=document.getElementById("confirmPassword").value;
+      if(password!==confirm){showMessage("Passwords do not match.");return;}
+      const cred=await auth.createUserWithEmailAndPassword(email,password);
+      const name=document.getElementById("displayName").value.trim();
+      if(name)await cred.user.updateProfile({displayName:name});
+      await cred.user.sendEmailVerification();
+      await auth.signOut();
+      setMode("login");
+      showMessage("Account created. Verify your email using the link we sent, then log in.",true);
+    }else{
+      const cred=await auth.signInWithEmailAndPassword(email,password);
+      await cred.user.reload();
+      if(!cred.user.emailVerified){
+        await cred.user.sendEmailVerification();
+        await auth.signOut();
+        showMessage("Your email is not verified yet. We sent another verification link.");
+      }else{
+        document.getElementById("memberEmail").textContent=cred.user.email;
+        authDialog.close();
+        if(!memberDialog.open)memberDialog.showModal();
+      }
+    }
+  }catch(error){
+    const code=error.code||"";
+    const messages={
+      "auth/email-already-in-use":"This email already has an account. Please log in.",
+      "auth/invalid-email":"Please enter a valid email address.",
+      "auth/weak-password":"Choose a stronger password (at least 8 characters).",
+      "auth/invalid-credential":"Email or password is incorrect.",
+      "auth/user-disabled":"This account is disabled. Contact support.",
+      "auth/too-many-requests":"Too many attempts. Please wait and try again."
+    };
+    showMessage(messages[code]||"Could not complete the request. Check Firebase setup and try again.");
+  }finally{
+    authSubmit.disabled=false;
+    authSubmit.textContent=authMode==="signup"?"Create secure account":"Log in securely";
+  }
+});
+
+document.getElementById("logout").addEventListener("click",async()=>{
+  if(auth)await auth.signOut();
+  memberDialog.close();
+});
+if(!appCheckReady)console.info("App Check is not active until a public reCAPTCHA v3 site key is added.");
+</script>
+</body>
+</html>
